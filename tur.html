@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Туры по Миру</title>
+    <style>
+        /* Общие стили */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 1rem 0;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: url('hero-bg.jpg') no-repeat center center/cover;
+            color: #fff;
+            padding: 4rem 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .hero h2, .hero p {
+            position: relative;
+            z-index: 1;
+        }
+
+        .destinations, .prices, .contact {
+            padding: 2rem 0;
+            background-color: #fff;
+            margin-top: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .destinations h2, .prices h2, .contact h2 {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .destination-list {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .destination {
+            width: 30%;
+            text-align: center;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .destination h3 {
+            margin-top: 0.5rem;
+        }
+
+        .carousel {
+            position: relative;
+            overflow: hidden;
+            height: 200px;
+            margin-bottom: 1rem;
+        }
+
+        .carousel img {
+            width: 100%;
+            height: auto;
+            display: block;
+            position: absolute;
+            transition: transform 0.5s ease;
+        }
+
+        .price-table {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .price-card {
+            background: #fff;
+            padding: 1rem;
+            border-radius: 8px;
+            width: 30%;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        form label {
+            margin: 0.5rem 0;
+        }
+
+        form input, form textarea {
+            padding: 0.5rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        form button {
+            padding: 0.5rem;
+            background: #333;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #555;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Туры по Миру</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#destinations">Направления</a></li>
+                    <li><a href="#prices">Цены</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Откройте для себя новые горизонты</h2>
+            <p>Лучшие туры по самым красивым уголкам мира. Найдите идеальное путешествие для себя!</p>
+        </div>
+    </section>
+
+
+    
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2>Популярные направления</h2>
+            <div class="destination-list">
+                <article class="destination">
+                    <h3>Париж</h3>
+                    <div class="carousel">
+                        <img src="./img/fde4534e98c03e4c4ade658cf38e9da0.jpg">
+                        <img src="">
+                        <img src="">
+                    </div>
+                    <p>Исследуйте город любви и насладитесь его культурой и историей.</p>
+                </article>
+                <article class="destination">
+                    <h3>Нью-Йорк</h3>
+                    <div class="carousel">
+                        <img src="https://yandex.kz/images/search?text=самые+красивые+фотки+нью+йорка&pos=9&rpt=simage&img_url=https%3A%2F%2Fbesthqwallpapers.com%2FUploads%2F10-11-2019%2F110698%2Fmanhattan-from-high-4k-skyscrapers-nyc-american-cities.jpg&from=tabbar&lr=221">
+                        <img src="https://yandex.kz/images/search?text=самые+красивые+фотки+нью+йорка&pos=38&rpt=simage&img_url=http%3A%2F%2Ffreski-fotooboi.ru%2Fimages%2Fcatalog%2F2657909.jpg&from=tabbar&lr=221">
+                        <img src="https://yandex.kz/images/search?p=1&text=самые+красивые+фотки+нью+йорка&pos=24&rpt=simage&img_url=https%3A%2F%2Fwww.fonstola.ru%2Fimages%2F202405%2Fwww.fonstola.ru.1716929491.2783.jpg&from=tabbar&lr=221">
+                    </div>
+                    <p>Окунитесь в жизнь большого города и посетите его знаменитые достопримечательности.</p>
+                </article>
+                <article class="destination">
+                    <h3>Токио</h3>
+                    <div class="carousel">
+                        <img src="https://yandex.kz/images/search?text=самые+красивые+фотки+токио&pos=0&rpt=simage&img_url=https%3A%2F%2Fi.artfile.ru%2F2048x1365_1068984_%5Bwww.ArtFile.ru%5D.jpg&from=tabbar&lr=221">
+                        <img src="https://yandex.kz/images/search?text=самые+красивые+фотки+токио&pos=22&rpt=simage&img_url=https%3A%2F%2Fa-z-animals.com%2Fmedia%2F2022%2F09%2Fshutterstock_566663563-2048x1365.jpg&from=tabbar&lr=221">
+                        <img src="https://yandex.kz/images/search?p=1&text=самые+красивые+фотки+токио&pos=18&rpt=simage&img_url=https%3A%2F%2Fimage.cnbcfm.com%2Fapi%2Fv1%2Fimage%2F107230098-1682362498475-gettyimages-1208124099-tae_4055getty.jpeg%3Fv%3D1687132489&from=tabbar&lr=221">
+                    </div>
+                    <p>Откройте для себя уникальное сочетание традиций и современных технологий.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="prices" class="prices">
+        <div class="container">
+            <h2>Цены на туры</h2>
+            <div class="price-table">
+                <div class="price-card">
+                    <h3>Стандартный тур</h3>
+                    <p>Продолжительность: 7 дней</p>
+                    <p>Цена: $500</p>
+                </div>
+                <div class="price-card">
+                    <h3>Люкс тур</h3>
+                    <p>Продолжительность: 10 дней</p>
+                    <p>Цена: $1000</p>
+                </div>
+                <div class="price-card">
+                    <h3>Эксклюзивный тур</h3>
+                    <p>Продолжительность: 14 дней</p>
+                    <p>Цена: $1500</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Контакты</h2>
+            <form action="submit_form.php" method="post">
+                <label for="name">Имя:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Сообщение:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+                <button type="submit">Отправить</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Туры по Миру. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const carousels = document.querySelectorAll('.carousel');
+            
+            carousels.forEach(carousel => {
+                const images = carousel.querySelectorAll('img');
+                let index = 0;
+
+                function showNextImage() {
+                    images[index].style.transform = 'translateX(-100%)';
+                    index = (index + 1) % images.length;
+                    images[index].style.transform = 'translateX(0)';
+                }
+
+                function startCarousel() {
+                    setInterval(showNextImage, 3000);
+                }
+
+                startCarousel();
+            });
+        });
+    </script>
+</body>
+</html>
